@@ -3,7 +3,6 @@
 <head>
 
 <!-- Google tag (gtag.js) -->
-<head>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-32Y0ZCCJEY"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -25,17 +24,15 @@
 
     <div class="navigationBar">
         <ul>
-            <li class="currentPage">
-                Home
+            <li class="currentPage" onclick="pageLocation('index')">
+                <img src="img/Home_Button.png" alt="Home" style="width: 106px; height: 60px;">
             </li>
-            <li onclick="pageLocation('map')">
-                Map
-            </li>
-            <li onclick="pageLocation('students')">
-                Explore
-            </li>
-            <li onclick="pageLocation('about')">
-                About
+            <li onclick="pageLocation('map')">MAP</li>
+            <li onclick="pageLocation('students')">EXPLORE</li>
+            <li onclick="pageLocation('about')">ABOUT</li>
+            <li onclick="pageLocation('live')">
+                <img src="img/Livestream.png" alt="Livestream"
+     style="width: 250px; height: 55px;">
             </li>
         </ul>
     </div>
@@ -47,20 +44,7 @@
         </div>
     </div>
 
-    <div class="livestream">
-<script src= "https://player.twitch.tv/js/embed/v1.js"></script>
-<div id="<player div ID>" style="display: flex; justify-content: center;"></div>
-<script type="text/javascript">
-  var options = {
-    width: 1280,
-    height: 720,
-    channel: "legowest77",
-    parent: ["wemakecoolstuff.org"]
-  };
-  var player = new Twitch.Player("<player div ID>", options);
-  player.setVolume(0.5);
-</script>
-    </div>
+
 <div class="homeLinksCard">
     <div class="homeLinksTitle">Before You Explore</div>
     
@@ -80,18 +64,16 @@
 </div>
   
   
-<div class="ctaButton" onclick="pageLocation('map')">Explore the Map</div>    
+<div class="ctaButton" onclick="pageLocation('map')">ETBD EXPO MAP</div>    
     <div class="footerHolder">
         <div class="footer">
             <ul>
-                <li onclick="goInstagram()">
-                    <img src="img/instagram.png">
-                </li>
-                <li onclick="goFacebook()">
-                    <img src="img/facebook.png">
+                <li onclick="goEmail()">
+                    Got Questions? Contact us at ETBD@miamioh.edu
                 </li>
             </ul>
         </div>
+    </div>
     </div>
     <script src="script.js"></script>
 </body>

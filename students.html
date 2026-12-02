@@ -26,140 +26,111 @@
     <div class="navigationBar">
         <ul>
             <li onclick="pageLocation('index')">
-                Home
+                <img src="img/Home_Button.png" alt="Home" style="width: 106px; height: 60px;">
             </li>
-            <li onclick="pageLocation('map')">
-                Map
-            </li>
-            <li class="currentPage" onclick="pageLocation('students')">
-                Explore
-            </li>
-            <li onclick="pageLocation('about')">
-                About
+            <li onclick="pageLocation('map')">MAP</li>
+            <li class="currentPage" onclick="pageLocation('students')">EXPLORE</li>
+            <li onclick="pageLocation('about')">ABOUT</li>
+            <li onclick="pageLocation('live')">
+                <img src="img/Livestream.png" alt="Livestream" style="width: 250px; height: 55px;">
             </li>
         </ul>
     </div>
 
     <div class="students">
         <div class="title">
-            Explore by Class or Name
+            EXPLORE PROJECTS
         </div>
         <!-- <div class="search">
             Search
-        </div> -->
+        </div>
         <div class="searchBox">
             <input type="text" id="search" placeholder="Search by Name, Project, Location, or Class" class="search">
         </div>
+        -->
         <div id="list"></div>
-        <!-- <div class="studentList">
+        <div class="studentList">
             <div class="class">
-                <div class="title">IMS 430</div>
+                <div class="title">Atrium</div>
                 <ul class="studentList">
-                    <li class="red">Alex Carter — IMS430</li>
-                    <li class="red">Riley Patel — IMS430</li>
-                    <li class="red">Dakota Rivera — IMS430</li>
-                    <li class="red">Blake Ward — IMS430</li>
-                    <li class="red">Micah Griffin — IMS430</li>
+                    <li class="red">CCA 195 A — BVK</li>
+                    <li class="red">CCA 195 B & D — Proffessor Sheffield</li>
+                    <li class="red">IMS 317 — Professor Long</li>
+                    <li class="red">IMS 354 — Professor Cannon</li>
                 </ul>
             </div>
 
             <div class="class">
-                <div class="title">IMS 440</div>
+                <div class="title">Lobby Tables</div>
                 <ul class="studentList">
-                    <li class="red">Quinn Johnson — IMS440</li>
-                    <li class="red">Charlie Foster — IMS440</li>
-                    <li class="red">Finley Torres — IMS440</li>
-                    <li class="red">Noel Myers — IMS440</li>
-                    <li class="red">Ari Russell — IMS440</li>
+                    <li class="green">IMS 452 — Professor Moran</li>
+                    <li class="green">IMS 465 — Professor McGinnis</li>
+                </ul>
+            </div>
+            <div class="class">
+                <div class="title">Room 103</div>
+                <ul class="studentList">
+                    <li class="red">IMS 215A — Professor McGinnis</li>
                 </ul>
             </div>
 
             <div class="class">
-                <div class="title">IMS 452</div>
+                <div class="title">Room 160</div>
                 <ul class="studentList">
-                    <li class="blue">Jordan Lee — IMS452</li>
-                    <li class="blue">Skyler Adams — IMS452</li>
-                    <li class="blue">Kendall Price — IMS452</li>
-                    <li class="blue">Lane Ford — IMS452</li>
-                    <li class="blue">Corey Alexander — IMS452</li>
+                    <li class="blue">IMS 228 — Professor Sheffield</li>
                 </ul>
             </div>
 
             <div class="class">
-                <div class="title">IMS 384</div>
+                <div class="title">Expo Stage</div>
                 <ul class="studentList">
-                    <li class="green">Taylor Smith — IMS384</li>
-                    <li class="green">Sawyer Bennett — IMS384</li>
-                    <li class="green">Marley Patterson — IMS384</li>
-                    <li class="green">Reese Flores — IMS384</li>
-                    <li class="green">Jamie Clark — IMS384</li>
+                    <li class="orange">IMS 440 — Professor Moran</li>
+                    <li class="orange">IMS 430 — Professor Hodgsion</li>
                 </ul>
             </div>
 
             <div class="class">
-                <div class="title">IMS 418</div>
+                <div class="title">Second Floor Atrium </div>
                 <ul class="studentList">
-                    <li class="orange">Morgan Reyes — IMS418</li>
-                    <li class="orange">Logan Baker — IMS418</li>
-                    <li class="orange">Tatum Diaz — IMS418</li>
-                    <li class="orange">Ellis Hughes — IMS418</li>
-                    <li class="orange">Remy Gonzales — IMS418</li>
+                    <li class="yellow">Personal Presenters - Games Club, Emma Personette, & Ivy W</li>
+                    <li class="yellow">IMS 212 — Professor LeMasters</li>
+                </ul>
+            </div>
+            
+            <div class="class">
+                <div class="title">Room 202-203</div>
+                <ul class="studentList">
+                    <li class="orange">IMS 453 — Professor DeMarks</li>
                 </ul>
             </div>
 
             <div class="class">
-                <div class="title">IMS 359</div>
+                <div class="title">Room 204</div>
                 <ul class="studentList">
-                    <li class="yellow">Casey Nguyen — IMS359</li>
-                    <li class="yellow">Hayden Cox — IMS359</li>
-                    <li class="yellow">Shawn Bryant — IMS359</li>
-                    <li class="yellow">Oakley Sullivan — IMS359</li>
-                    <li class="yellow">Drew Wilson — IMS359</li>
+                    <li class="orange">IMS 259 — Professor Kuhn</li>
+                </ul>
+            </div>
+
+               <div class="class">
+                <div class="title">Room 281</div>
+                <ul class="studentList">
+                    <li class="blue">CCA 195 D + E — Professor Strantz</li>
                 </ul>
             </div>
 
             <div class="class">
-                <div class="title">IMS 392</div>
+                <div class="title">Room 283</div>
                 <ul class="studentList">
-                    <li class="blue">Parker Brown — IMS392</li>
-                    <li class="blue">Jules Simmons — IMS392</li>
-                    <li class="blue">Phoenix Gray — IMS392</li>
-                    <li class="blue">River Long — IMS392</li>
-                    <li class="blue">Zion Graham — IMS392</li>
+                    <li class="green">IMS 488 — Professor Long</li>
                 </ul>
-            </div>
-
-            <div class="class">
-                <div class="title">IMS 486</div>
-                <ul class="studentList">
-                    <li class="green">Avery Kim — IMS486</li>
-                    <li class="green">Emerson Hill — IMS486</li>
-                    <li class="green">Kai Hamilton — IMS486</li>
-                    <li class="green">Sage Hayes — IMS486</li>
-                    <li class="green">Rowan Scott — IMS486</li>
-                </ul>
-            </div>
-
-            <div class="class">
-                <div class="title">IMS 518</div>
-                <ul class="studentList">
-                    <li class="orange">Quinn Johnson — IMS518</li>
-                    <li class="orange">Jordan Lee — IMS518</li>
-                    <li class="orange">Taylor Smith — IMS518</li>
-                    <li class="orange">Morgan Reyes — IMS518</li>
-                    <li class="orange">Casey Nguyen — IMS518</li>
-                </ul>
-            </div>
-        </div> -->
+            </div> 
+        </div>
     </div>
-    <div class="footerHolder">
+<div class="footerHolder">
         <div class="footer">
             <ul>
-                <li onclick="goInstagram()">
-                    <img src="img/instagram.png">
-                </li>
-                <li onclick="goFacebook()">
-                    <img src="img/facebook.png">
+                <li onclick="goEmail()">
+                    Got Questions? Contact us at ETBD@miamioh.edu
                 </li>
             </ul>
         </div>

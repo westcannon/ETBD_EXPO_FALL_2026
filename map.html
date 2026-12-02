@@ -22,10 +22,15 @@
 <body>
     <div class="navigationBar">
         <ul>
-            <li onclick="pageLocation('index')">Home</li>
-            <li class="currentPage" onclick="pageLocation('map')">Map</li>
-            <li onclick="pageLocation('students')">Explore</li>
-            <li onclick="pageLocation('about')">About</li>
+            <li onclick="pageLocation('index')">
+                <img src="img/Home_Button.png" alt="Home" style="width: 106px; height: 60px;">
+            </li>
+            <li class="currentPage"onclick="pageLocation('map')">MAP</li>
+            <li onclick="pageLocation('students')">EXPLORE</li>
+            <li onclick="pageLocation('about')">ABOUT</li>
+            <li onclick="pageLocation('live')">
+                <img src="img/Livestream.png" alt="Livestream" style="width: 250px; height: 55px;">
+            </li>
         </ul>
     </div>
 
@@ -37,7 +42,7 @@
 
         <div class="mapWrapper">
 <div class="mapContainer activeMap" id="expoMap">
-  <img src="img/OnlineMap.png" alt="ETBD Expo map" class="floorMap">
+  <img src="img/2026expomap.png" alt="ETBD Expo map" class="floorMap">
 
     <!-- Map pins disabled
     <button class="mapPin pin1" onclick="openMapCard('annas228')"></button>
@@ -73,11 +78,8 @@
     <div class="footerHolder">
         <div class="footer">
             <ul>
-                <li onclick="goInstagram()">
-                    <img src="img/instagram.png" alt="Instagram">
-                </li>
-                <li onclick="goFacebook()">
-                    <img src="img/facebook.png" alt="Facebook">
+                <li onclick="goEmail()">
+                    Got Questions? Contact us at ETBD@miamioh.edu
                 </li>
             </ul>
         </div>
